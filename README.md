@@ -1,5 +1,7 @@
 # Offer Lens
 
+**Live demo:** https://offer-lens-65sq.onrender.com (the first visit can take a minute while the free server wakes up)
+
 Paste an internship posting. Offer Lens pulls out the skills, deadline and pay, marks where each came from in the text, and lists what the posting leaves out. Then you track the application on a board: Saved, Applied, Interview, Offer.
 
 ## Run it

@@ -42,6 +42,12 @@ describe('rules reader', () => {
     expect(quote('company')).toBe('Fernhill Systems');
     expect(quote('deadline')).toBe('Apply by 20 January 2027');
   });
+  it.each([
+    ['Full Stack Intern at Larkspur Digital. Skills: React.', 'Larkspur Digital'],
+    ['Intern at Acme.io. Apply now.', 'Acme.io'],
+    ['Frontend Intern at Harrow & Pine\nStipend: none', 'Harrow & Pine'],
+    ['Tidepool Maps is looking for an intern.', 'Tidepool Maps'],
+  ])('finds the company in %j', (text, company) => expect(readWithRules(text, TODAY).company).toBe(company));
   it('tells Java and JavaScript apart', () => {
     expect(readWithRules('You need JavaScript.', TODAY).skills).toEqual(['JavaScript']);
     expect(readWithRules('You need Java.', TODAY).skills).toEqual(['Java']);

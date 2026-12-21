@@ -21,6 +21,9 @@ const VARIABLE = /\b(?:performance|incentives?|commissions?|variable|bonus(?:es)
 const BASE = /\b(?:fixed|base|guaranteed)\b|\bplus\b|\+/i;
 const UNPAID = /\bunpaid\b|\bno (?:stipend|pay|salary|monetary)\b|\bnot (?:be )?(?:a )?paid\b|\bwithout (?:a )?(?:stipend|pay)\b/i;
 
+// A capitalised name of up to four words. Dots count only inside a word ("Acme.io"), so a name stops at the end of its sentence.
+const NAME = "[A-Z][\\w&]*(?:\\.[\\w&]+)*(?: (?:[A-Z]|&(?= ))[\\w&]*(?:\\.[\\w&]+)*){0,3}";
+
 /** First match of `re`, narrowed to its first capture group, as { value, start, end }. */
 function find(text, re) {
   const m = new RegExp(re.source, re.flags.includes('d') ? re.flags : `${re.flags}d`).exec(text);
@@ -64,8 +67,8 @@ export function readWithRules(text, today) {
 
   const company = mark('company', first(text,
     label('company(?: name)?|organi[sz]ation|employer'),
-    /\b(?!(?:This|The|We|It|Our|There|Who)\b)([A-Z][\w&.]*(?: [A-Z][\w&.]*){0,3}) is (?:hiring|looking|seeking|a |an )/,
-    /^[^\n]*?\bat ([A-Z][\w&.]*(?: [A-Z][\w&.]*){0,3})/,
+    new RegExp(`\\b(?!(?:This|The|We|It|Our|There|Who)\\b)(${NAME}) is (?:hiring|looking|seeking|a |an )`),
+    new RegExp(`^[^\\n]*?\\bat (${NAME})`),
     /^about (?!the |us\b|you\b|this |role|internship)([A-Z][\w&. ]{1,40})$/im));
 
   const role = mark('role', first(text,
