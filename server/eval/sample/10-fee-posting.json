@@ -1,0 +1,11 @@
+{
+  "text": "Full Stack Intern - Codehaven\nLearn the MERN stack on live projects. Pay a registration fee of ₹999 to reserve your seat.\nStipend up to ₹20,000 for top performers.\nHurry, last date 28 December!",
+  "readOn": "2026-12-21",
+  "expected": {
+    "deadline": "2026-12-28",
+    "payType": "incentive",
+    "skills": [
+      "MERN"
+    ]
+  }
+}

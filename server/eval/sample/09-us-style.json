@@ -1,0 +1,13 @@
+{
+  "text": "Software Engineering Intern\nCompany: Wexcombe Robotics\nPay is $28 per hour. You'll work in C++ and Python on Linux.\nApplication deadline: January 15, 2027",
+  "readOn": "2026-12-21",
+  "expected": {
+    "deadline": "2027-01-15",
+    "payType": "fixed",
+    "skills": [
+      "C++",
+      "Python",
+      "Linux"
+    ]
+  }
+}

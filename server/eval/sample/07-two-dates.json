@@ -1,0 +1,13 @@
+{
+  "text": "Backend Intern (Java)\nProgram dates: 1 March 2027 to 31 May 2027. Applications must reach us no later than 5 February 2027.\nYou will write Java and Spring Boot services over MySQL.\nPay: ₹30,000 a month.",
+  "readOn": "2026-12-21",
+  "expected": {
+    "deadline": "2027-02-05",
+    "payType": "fixed",
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "MySQL"
+    ]
+  }
+}

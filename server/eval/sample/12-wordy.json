@@ -1,0 +1,15 @@
+{
+  "text": "We're growing, and we'd love a hand! Our design-minded engineers at Fennel & Co build with Vue and GraphQL, ship with Docker to AWS, and sketch in Figma. If that sounds fun, write to us by the 14th of January. Interns get a guaranteed ₹15,000 every month and a quarterly bonus tied to team goals.",
+  "readOn": "2026-12-21",
+  "expected": {
+    "deadline": "2027-01-14",
+    "payType": "mixed",
+    "skills": [
+      "Vue.js",
+      "GraphQL",
+      "Docker",
+      "AWS",
+      "Figma"
+    ]
+  }
+}

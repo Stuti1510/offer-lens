@@ -1,0 +1,13 @@
+{
+  "text": "Frontend Intern at Harrow & Pine\nStipend: ₹18,000 per month. You will have a performance review at the end of each month.\nStack: Next.js, TypeScript, Tailwind CSS.\nApply by 2027-01-22.",
+  "readOn": "2026-12-21",
+  "expected": {
+    "deadline": "2027-01-22",
+    "payType": "fixed",
+    "skills": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS"
+    ]
+  }
+}

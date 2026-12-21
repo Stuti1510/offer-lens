@@ -1,0 +1,14 @@
+# Local database for development and tests.
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: offerlens
+      POSTGRES_PASSWORD: offerlens
+      POSTGRES_DB: offerlens
+    ports: ["127.0.0.1:5432:5432"]
+    volumes:
+      - data:/var/lib/postgresql/data
+      - ./server/test/create-test-db.sql:/docker-entrypoint-initdb.d/test.sql:ro
+volumes:
+  data:

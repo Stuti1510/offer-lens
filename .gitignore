@@ -1,0 +1,6 @@
+node_modules
+dist
+.env
+*.log
+# Real postings are other people's text. Keep them on your machine.
+server/eval/real/*.json

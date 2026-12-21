@@ -1,0 +1,23 @@
+{
+  "name": "offer-lens",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "migrate": "npm run migrate -w server",
+    "start": "npm start -w server",
+    "test": "npm test -w server",
+    "eval": "npm run eval -w server --"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}

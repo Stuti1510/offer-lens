@@ -1,0 +1,14 @@
+{
+  "text": "Internship opportunity: Web Developer Intern\nOrganisation: Lumen Orchard\n\nFinal-year students with HTML, CSS, JavaScript and React may apply. Selected students will receive Rs. 10,000 per month for 3 months.\nLast date for applications: 12th January, 2027.",
+  "readOn": "2026-12-21",
+  "expected": {
+    "deadline": "2027-01-12",
+    "payType": "fixed",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React"
+    ]
+  }
+}
